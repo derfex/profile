@@ -3,6 +3,9 @@
 > [!TIP]
 > [Pragmatic calculations: public version](..).
 
+- [2026-12-25](./2026-12-25)
+  - Add the icons for the PWA.
+
 - [2026-11-20](./2026-11-20)
   - Use `localStorage`.
   - Add “Reset” button.
