@@ -5,6 +5,9 @@ description: "Investigate projects implemented by derfex."
 
 # `derfex`'s portfolio
 
+> [!TIP]
+> [Russian version (ru: версия на русском языке)][RussianVersion].
+
 ## TypeScript
 
 Main repository of TypeScript projects: [elaboration][elaboration].
@@ -18,7 +21,7 @@ A thoughtfully handcrafted customizable web-page showcasing my skills and experi
 - [source code][derfex-profile-source]
 
 Technologies:  
-Angular 21, RxJS, Web API, SASS, SVG, Nx, ESLint, Prettier.  
+Angular 22, RxJS, Web API, SASS, SVG, Nx, ESLint, Prettier.  
 [Explore the details][derfex-profile-technologies].
 
 ### Pet shop
@@ -32,16 +35,16 @@ Technologies:
 Angular 20, Angular Material, Nx, ESLint, Prettier.  
 [Explore the details][pet-shop-technologies].
 
-### Philistine calculations
+### Pragmatic calculations
 
-Calculators that I use in my everyday life.
+Calculators that I use in my everyday life. As Progressive Web Application (PWA).
 
-- [deployed application][philistine-calculations-deployed]
-- [source code][philistine-calculations-source]
+- [deployed application][pragmatic-calculations-deployed]
+- [source code][pragmatic-calculations-source]
 
 Technologies:  
 Vue 3 (composition API), `vue-router`, SASS, Nx, ESLint, Prettier.  
-[Explore the details][philistine-calculations-technologies].
+[Explore the details][pragmatic-calculations-technologies].
 
 ### Vehicles registry
 
@@ -70,29 +73,46 @@ HTML, CSS, JS.
 
 ---
 
-*Actualized: 2026-06-08*
+*Actualized: 2027-01-01*
 
 ---
 
 Carefully crafted with 🧠  
-by [`derfex`][derfex-profile-deployed] | 2019 – 2026
+by [`derfex`][derfex-profile-deployed] | 2019 – 2027
 
+
+[RussianVersion]: ../portfolio-ru
 
 [derfex-profile-deployed]: https://derfex.github.io/profile
+
 [derfex-profile-source]: https://github.com/derfex/elaboration/tree/master/apps/derfex-profile
+
 [derfex-profile-technologies]: https://github.com/derfex/elaboration/blob/master/apps/derfex-profile/documentation/technologies.md
 
+
 [elaboration]: https://github.com/derfex/elaboration
+
 [pet-shop-deployed]: https://derfex.github.io/elaboration/apps/pet-shop/browser
+
 [pet-shop-source]: https://github.com/derfex/elaboration/tree/master/apps/pet-shop
+
 [pet-shop-technologies]: https://github.com/derfex/elaboration/blob/master/apps/pet-shop/documentation/technologies.md
-[philistine-calculations-deployed]: https://derfex.github.io/profile/portfolio/apps/philistine-calculations
-[philistine-calculations-source]: https://github.com/derfex/elaboration/tree/master/apps/philistine-calculations-fe
-[philistine-calculations-technologies]: https://github.com/derfex/elaboration/blob/master/apps/philistine-calculations-fe/documentation/technologies.md
+
+[pragmatic-calculations-deployed]: https://derfex.github.io/profile/portfolio/apps/pragmatic-calculations
+
+[pragmatic-calculations-source]: https://github.com/derfex/elaboration/tree/master/apps/pragmatic-calculations-fe
+
+[pragmatic-calculations-technologies]: https://github.com/derfex/elaboration/blob/master/apps/pragmatic-calculations-fe/documentation/technologies.md
+
 [vehicles-registry-deployed]: https://derfex.github.io/profile/portfolio/apps/vehicles-registry
+
 [vehicles-registry-source]: https://github.com/derfex/elaboration/tree/master/apps/vehicles-registry-fe
+
 [vehicles-registry-technologies]: https://github.com/derfex/elaboration/blob/master/apps/vehicles-registry-fe/documentation/technologies.md
 
+
 [pure-tasks]: https://github.com/derfex/pure-tasks
+
 [tic-tac-toe-deployed]: https://derfex.github.io/pure-tasks/tic-tac-toe
+
 [tic-tac-toe-source]: https://github.com/derfex/pure-tasks/tree/master/tic-tac-toe
